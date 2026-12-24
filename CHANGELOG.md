@@ -1,3 +1,10 @@
+## [3.2.1](https://github.com/aashari/boilerplate-mcp-server/compare/v3.2.0...v3.2.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* keep saved response files readable by their owner only ([0e28310](https://github.com/aashari/boilerplate-mcp-server/commit/0e283101342b0c13a0dc0207b087eaf836f8fbf3))
+
 # [3.2.0](https://github.com/aashari/boilerplate-mcp-server/compare/v3.1.0...v3.2.0) (2026-02-17)
 
 
